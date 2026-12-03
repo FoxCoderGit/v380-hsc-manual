@@ -1,4 +1,10 @@
-.DS_Store
-.idea/
-.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+*.es
+*.h264
+*.hevc
+*.mp4
+*.wav
+*.pem
 *.log
