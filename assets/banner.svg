@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="v380-hsc-manual">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.6" stop-color="#10161f"/><stop offset="1" stop-color="#1a120b"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f0883e" stop-opacity="0.35"/><stop offset="1" stop-color="#f0883e" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+</defs>
+<rect width="1280" height="420" fill="url(#bg)"/>
+<rect width="1280" height="420" fill="url(#grid)"/>
+<circle cx="1120" cy="90" r="300" fill="url(#glow)"/>
+<rect width="1280" height="8" fill="#f0883e"/>
+<circle cx="1115" cy="150" r="86" fill="none" stroke="#f0883e" stroke-width="10"/>
+<circle cx="1115" cy="150" r="34" fill="#f0883e"/>
+<text x="72" y="86" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#8b949e">FoxCoderGit</text>
+<text x="70" y="176" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="76" font-weight="700" fill="#f0f6fc">v380-hsc-manual</text>
+<rect x="72" y="198" width="120" height="6" rx="3" fill="#f0883e"/>
+<text x="72" y="252" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#c9d1d9">Unofficial V380 Pro HSC protocol manual + Python reference</text><text x="72" y="288" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#c9d1d9">client</text>
+<rect x="72" y="342" width="127" height="36" rx="18" fill="none" stroke="#f0883e" stroke-opacity="0.65"/><text x="135.5" y="366" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#f0b27a" text-anchor="middle">ip-camera</text><rect x="213" y="342" width="72" height="36" rx="18" fill="none" stroke="#f0883e" stroke-opacity="0.65"/><text x="249.0" y="366" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#f0b27a" text-anchor="middle">v380</text><rect x="299" y="342" width="61" height="36" rx="18" fill="none" stroke="#f0883e" stroke-opacity="0.65"/><text x="329.5" y="366" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#f0b27a" text-anchor="middle">hsc</text><rect x="374" y="342" width="72" height="36" rx="18" fill="none" stroke="#f0883e" stroke-opacity="0.65"/><text x="410.0" y="366" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#f0b27a" text-anchor="middle">iotc</text><rect x="460" y="342" width="237" height="36" rx="18" fill="none" stroke="#f0883e" stroke-opacity="0.65"/><text x="578.5" y="366" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#f0b27a" text-anchor="middle">reverse-engineering</text>
+</svg>
