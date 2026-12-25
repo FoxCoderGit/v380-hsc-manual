@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="v380-hsc-manual banner" width="100%"></p>
 
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <h1 align="center">V380 HSC — Practical Protocol Manual</h1>
 
 <p align="center"><strong>Unofficial V380 Pro IP-camera HSC protocol manual (in Russian) + Python reference client: X25519/AES, relay/IOTC, media, PTZ, SD recordings.</strong></p>
